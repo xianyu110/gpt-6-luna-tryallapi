@@ -2,6 +2,8 @@
 
 > **GPT‑6‑Luna**（TryAllAPI 模型 ID：`gpt-6-luna`）是 OpenAI GPT‑6 系列高性价比轻量模型，约 105 万上下文、推理强度可调，继承 Astra 核心能力，主打极速、超低价，适合大批量并发、摘要提取、子 Agent 等高频任务。价格接口标签为「对话 / 工具 / 识图 / 思考」。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读基价与分组倍率，到 `POST /v1/chat/completions` 的完整接入流程。价格与分组倍率取数 **2026-10-27（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：本文模型 `gpt-6-luna` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/gpt-6-luna.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** GPT-6-Luna · gpt-6-luna · TryAllAPI · OpenAI 兼容 · openai-response · `/v1/chat/completions`
 
 ---
@@ -202,6 +204,7 @@ TryAllAPI 上是 **`gpt-6-luna`**。请求体 `"model"` 填该字符串。
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 实测汇总（本文模型） | [tryallapi-hub · gpt-6-luna](https://xianyu110.github.io/tryallapi-hub/models/gpt-6-luna.html) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
 价格取数 2026-10-27（北京），以页面实时为准。
